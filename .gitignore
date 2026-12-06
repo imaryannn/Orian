@@ -92,3 +92,5 @@ playwright-report/
 test-results/
 *.zip
 *.tsbuildinfo
+
+docs/media
